@@ -23,8 +23,8 @@
   }
 
 body {
-    height: 100vh;
-    background-color: var(--color-fondo-claro);
+    height: 200vh;
+    background-color: var(--color-fondo-oscuro);
     }
 
 header {
@@ -34,19 +34,22 @@ header {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    border: 1px solid black;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     }
 
 .contenedor-header {
+    
     width: 1440px;
     height: 64px;
     display: flex;
     flex-direction: row;
     justify-content: start;
     align-items: center;
-    gap: 46px;
-    padding: 0px 25px;
-    border: 1px solid black;
+    gap: 41px;
+    padding: 0px 32px;
+  
     }
 
 .contenedor-logo {
@@ -54,8 +57,8 @@ header {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    gap: 12px;
-    border: 1px solid black;
+    gap: 14px;
+ 
 }    
     
 
@@ -72,7 +75,7 @@ header {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    border: 1px solid black;
+
     }
     
 .navegacion-isquierda {
@@ -80,7 +83,7 @@ header {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    gap: 24px;
+    gap: 29px;
 }    
     
 .navegacion-isquierda a {
@@ -89,18 +92,43 @@ header {
     font-family: 'Inter', sans-serif;
     font-weight: 500;
     font-size: 13px;
-     
+}
 
+.navegacion-isquierda a i {
+    padding: 0 16px;
 }
 
 
 
-.navegacion-derecha a {
-    text-decoration: none;
+.navegacion-derecha {
+   display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-prueba-openai {
+    background-color: var(--color-boton-claro);
     color: var(--color-texto-fondo-claro);
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
     font-family: 'Inter', sans-serif;
     font-weight: 500;
-    font-size: 13px; 
-
+    font-size: 13px;
+    cursor: pointer;
 }
- 
+
+
+.btn-hablar-con {
+    background-color: var(--color-boton-oscuro);
+    color: var(--color-texto-fondo-oscuro);
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+}
