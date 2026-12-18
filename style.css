@@ -30,6 +30,9 @@
 body {
     height: 200vh;
     background-color: var(--color-fondo-claro);
+    display: flex;
+    flex-direction: column;
+    gap: 20px
     }
 
 /* ====== ESTRUCTURA CSS HEADER ====== */
@@ -44,7 +47,6 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    border: 1px solid var(--color-boton-claro);
     }
 
 .contenedor-header {
@@ -230,4 +232,52 @@ header {
     .btn-hablar-con {
         display: none;
     }  
+ }
+
+
+ /* ====== ESTRUCTURA CSS SECTION HERO ====== */
+
+ .contenedor-hero {
+    width: 1440px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+    border: 1px solid black;
+    overflow-wrap: break-word
+ }
+
+ .contenedor-hero-isquierdo {
+    width: 664px;
+    height: 664px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    
+ }
+
+ .hero-isquierdo-texto {
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+
+ }
+
+ .hero-isquierdo-texto .p-openai  {
+    font-size: 14px;
+    font-weight: 500;
+ }
+
+ .hero-isquierdo-texto h1 {
+    font-size: 64px;
+    font-weight: 400;
+ }
+
+ .hero-isquierdo-texto .p-reune {
+    font-size: 16px;
+    font-weight: 400;
  }
