@@ -12,11 +12,13 @@
         --color-texto-fondo-claro: #000000;
         --color-texto-fondo-oscuro: #FFFFFF;
          /* COLOR BOTONES */
-        --color-boton-claro: #E9E9E9;
+        --color-botones-nav-claros: #656565;
+        --color-boton-claro: #f0f0f0;
         --color-boton-oscuro: #000000;
          /* COLOR HOVER */
-        --color-hover-boton-claro: #b7b7b7;
-        --color-hover-boton-oscuro: #080808;
+        --color-hover-texto-nav-isquierdo: #080808;
+        --color-hover-boton-claro: #d8d8d8;
+        --color-hover-boton-oscuro: #303030;
     }
 
 *{
@@ -91,23 +93,17 @@ header {
     align-items: center;
     gap: 29px;
 }    
+
+
     
 .navegacion-isquierda a {
     text-decoration: none;
-    color: var(--color-texto-fondo-claro);
+    color: var(--color-botones-nav-claros);
     font-family: 'Inter', sans-serif;
     font-weight: 500;
     font-size: 13px;
 
 }
-
-.btn-lupa {
-    padding: 0 16px;
-    border: none;
-    background-color: var(--color-fondo-claro);
-}
-
-
 
 .navegacion-derecha {
    display: flex;
@@ -120,12 +116,16 @@ header {
 
 /* ====== BOTONES HEADER ====== */
 
-.navegacion-isquierda .btn-lupa {
+.btn-lupa {
     padding: 0 16px;
     border: none;
     background-color: var(--color-fondo-claro);
+    color: var(--color-botones-nav-claros);
+    -webkit-text-stroke: 0.3px currentColor;
     cursor: pointer;
+
 }
+
 
 .btn-prueba-openai {
     background-color: var(--color-boton-claro);
@@ -137,6 +137,10 @@ header {
     font-weight: 500;
     font-size: 13px;
     cursor: pointer;
+}
+
+.btn-prueba-openai i {
+    -webkit-text-stroke: 0.3px currentColor;
 }
 
 .btn-hablar-con {
@@ -154,23 +158,76 @@ header {
 .btn-lupa-responsive {
     display: none; 
     background-color: var(--color-fondo-claro);
-    color: var(--color-texto-fondo-claro);
+    color: var(--color-botones-nav-claros);
     border: none;
-    padding: 10px 22px;
+    padding: 0px 7px;
     cursor: pointer;
+    -webkit-text-stroke: 0.3px currentColor;
 }
 
 .btn-layout-nav-responsive {
     display: none; 
     background-color: var(--color-fondo-claro);
-    color: var(--color-texto-fondo-claro);
+    color: var(--color-botones-nav-claros);
     border: none;
-    padding: 10px 22px;
+    padding: 0px 7px;
     cursor: pointer;
+    -webkit-text-stroke: 0.3px currentColor
+    
+}
+
+/* ====== ESTRUCTURA HOVER ====== */
+
+.navegacion-isquierda:hover {
+    color: var(--color-hover-texto-nav-isquierdo);
+    transition: color 0.2s ease;
+}
+
+.btn-lupa-responsive:hover {
+    color: var(--color-hover-texto-nav-isquierdo);
+    transition: color 0.2s ease;
+}
+
+.btn-layout-nav-responsive:hover {
+    color: var(--color-hover-texto-nav-isquierdo);
+    transition: color 0.2s ease;
+}
+
+.btn-prueba-openai:hover {
+    background-color: var(--color-hover-boton-claro);
+    transition: background-color 0.25s ease;
+
+}
+
+.btn-hablar-con:hover {
+    background-color: var(--color-hover-boton-oscuro);
+    transition: background-color 0.25s ease;
+
 }
 
 /* ====== ESTRUCTURA RESPONSIVE HEADER ====== */
 
-@media screen (max-width: 1250px) {
-    
-}
+@media screen and (max-width: 1250px) {
+    .navegacion-isquierda {
+        display: none;
+    }
+    .contenedor-navegacion {
+        display: flex;
+        justify-content: flex-end;
+    }
+    .btn-lupa-responsive {
+        display: block;
+    }
+    .btn-layout-nav-responsive {
+     display: block; 
+    }
+ }
+ 
+ @media screen and (max-width: 768px) {
+    .btn-prueba-openai {
+        display: none;
+    }
+    .btn-hablar-con {
+        display: none;
+    }  
+ }
