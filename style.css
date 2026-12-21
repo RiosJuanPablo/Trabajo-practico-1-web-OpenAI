@@ -461,16 +461,39 @@ header {
     display: flex;
     flex-direction: row;
     gap: 25px;
-    flex: 3;
+    
  }
 
- .tarjeta-chatgpt {
-    display: flex;
+ .tarjeta {
+    background-color: var(--color-boton-claro);
+    display: flex; 
     flex-direction: column;
-    justify-content: end;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 8px 8px 8px 8px;
+    gap: 20px;
  }
 
- .tarjeta-chatgpt ul {
+    
+
+ .tarjeta-imagen img {
+    border-radius: 5px;
+ }
+
+
+
+ .tarjeta-texto {
+    border: 1px solid black;
+    margin-left: 15px;
+    font-family: 'Inter', sans-serif;
     list-style-position: inside;
     padding-left: 0;
+ }
+
+ .tarjeta-texto h3 {
+    font-size: 24px;
+    font-weight: 400;
+    
  }
