@@ -422,3 +422,55 @@ header {
     
   }
  }
+
+ /*===== SECTION TARJETAS ======*/
+
+ .contenedor-section-tarjetas {
+    width: 1440px;      
+    height: px;   
+    gap: 41px;
+    padding: 0px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ .contenedor-titulo-parrafo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.contenedor-titulo-parrafo h2 {
+    font-size: 48px;
+    font-weight: 400; 
+}
+
+
+.contenedor-titulo-parrafo p {
+    width: 520px;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+    padding-top: 25px;
+
+ }
+
+ .contenedor-tarjetas {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    flex: 3;
+ }
+
+ .tarjeta-chatgpt {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+ }
+
+ .tarjeta-chatgpt ul {
+    list-style-position: inside;
+    padding-left: 0;
+ }
