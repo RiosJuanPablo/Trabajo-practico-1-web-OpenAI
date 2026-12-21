@@ -429,7 +429,7 @@ header {
     width: 1440px;      
     height: px;   
     gap: 41px;
-    padding: 0px 32px;
+    padding: 50px 32px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -447,40 +447,40 @@ header {
     font-weight: 400; 
 }
 
-
 .contenedor-titulo-parrafo p {
     width: 520px;
     font-size: 15px;
     font-weight: 400;
     text-align: center;
     padding-top: 25px;
-
- }
+}
 
  .contenedor-tarjetas {
+    
     display: flex;
     flex-direction: row;
     gap: 25px;
     
- }
+}
 
  .tarjeta {
+    width: 443px;
+    height: 554px;
     background-color: var(--color-boton-claro);
     display: flex; 
     flex-direction: column;
-    justify-content: center;
+    
     align-items: center;
-    border: 1px solid black;
     border-radius: 8px;
     padding: 8px 8px 8px 8px;
     gap: 20px;
- }
+}
 
     
 
  .tarjeta-imagen img {
     border-radius: 5px;
- }
+}
 
 
 
@@ -490,10 +490,9 @@ header {
     font-family: 'Inter', sans-serif;
     list-style-position: inside;
     padding-left: 0;
- }
+}
 
  .tarjeta-texto h3 {
     font-size: 24px;
     font-weight: 400;
-    
- }
+}
