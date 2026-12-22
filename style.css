@@ -447,7 +447,7 @@ header {
 }
 
 .contenedor-titulo-parrafo p {
-    width: 520px;
+    max-width: 520px;
     font-size: 15px;
     font-weight: 400;
     text-align: center;
@@ -457,60 +457,81 @@ header {
 
 /*====== TARJETAS ===========================================================================*/ 
 
- .contenedor-tarjetas {
-    max-width: ;
-    max-height: ;
+.contenedor-tarjetas {
+    max-width: 100%;
+    max-height: 100%;
     display: flex;
     flex-direction: row;
     gap: 25px;
 }
 
- .tarjeta {
-    max-width: 430px;
-    max-height: 584px;
+.tarjeta {
     background-color: var(--color-boton-claro);
     display: flex; 
     flex-direction: column;
     border-radius: 8px;
+    padding: 8px 8px;
+    gap: 15px;
     border: 1px solid black;
 }
 
 .tarjeta.chat_gpt 
-.tarjeta.investigacion-a-fondo 
-.tarjeta.recuperacion-de-conocimiento {
+.tarjeta.investigacion_a_fondo 
+.tarjeta.recuperacion_de_conocimiento {
   flex: 1;
+}
+   
+.tarjeta-imagen img {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+   
 }
 
 .tarjeta-texto-btn {
-   
+    font-family: 'Inter', sans-serif;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    
-
+    align-items: center;
+    gap: 30px;
+    padding: 0 12px 12px;
 }
-    
-
-.tarjeta-imagen img {
-    border-radius: 5px;
-}
-
-
 
 .tarjeta-texto {
-    
-    margin-left: 15px;
-    font-family: 'Inter', sans-serif;
     list-style-position: inside;
-    padding-left: 0;
-    flex: 1
 }
 
-.tarjeta-texto h3 {
+.tarjeta-texto .texto_h3 {
     font-size: 24px;
-    font-weight: 400;
+    font-weight: 500;
+    margin-bottom: 12px;
 }
 
-.tarjeta-btn {
+.tarjeta-texto .texto_span {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    font-style: italic;
+}
 
+.tarjeta-texto .texto_lista {
+    margin: 16px 0px;
+    list-style-position: outside;
+    padding-left: 1.25rem;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 2;
+}
+
+.btn_tarjeta {
+    background-color: var(--color-boton-oscuro);
+    color: var(--color-texto-fondo-oscuro);
+    border: none;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
 }
