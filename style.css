@@ -426,13 +426,12 @@ header {
  /*===== SECTION TARJETAS ======*/
 
  .contenedor-section-tarjetas {
-    width: 1440px;      
-    height: px;   
-    gap: 41px;
+    max-width: 1440px;      
     padding: 50px 32px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 41px;
  }
 
  .contenedor-titulo-parrafo {
@@ -455,44 +454,63 @@ header {
     padding-top: 25px;
 }
 
+
+/*====== TARJETAS ===========================================================================*/ 
+
  .contenedor-tarjetas {
-    
+    max-width: ;
+    max-height: ;
     display: flex;
     flex-direction: row;
     gap: 25px;
-    
 }
 
  .tarjeta {
-    width: 443px;
-    height: 554px;
+    max-width: 430px;
+    max-height: 584px;
     background-color: var(--color-boton-claro);
     display: flex; 
     flex-direction: column;
-    
-    align-items: center;
     border-radius: 8px;
-    padding: 8px 8px 8px 8px;
-    gap: 20px;
+    border: 1px solid black;
 }
 
+.tarjeta.chat_gpt 
+.tarjeta.investigacion-a-fondo 
+.tarjeta.recuperacion-de-conocimiento {
+  flex: 1;
+}
+
+.tarjeta-texto-btn {
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     
 
- .tarjeta-imagen img {
+}
+    
+
+.tarjeta-imagen img {
     border-radius: 5px;
 }
 
 
 
- .tarjeta-texto {
-    border: 1px solid black;
+.tarjeta-texto {
+    
     margin-left: 15px;
     font-family: 'Inter', sans-serif;
     list-style-position: inside;
     padding-left: 0;
+    flex: 1
 }
 
- .tarjeta-texto h3 {
+.tarjeta-texto h3 {
     font-size: 24px;
     font-weight: 400;
+}
+
+.tarjeta-btn {
+
 }
