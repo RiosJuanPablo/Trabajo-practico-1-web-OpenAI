@@ -423,7 +423,13 @@ header {
   }
  }
 
- /*===== SECTION TARJETAS ======*/
+
+
+
+
+ 
+
+ /*===== SECTION TARJETAS =====================================================================*/
 
  .contenedor-section-tarjetas {
     max-width: 1440px;      
@@ -530,16 +536,13 @@ header {
 
 
 .contenedor_btn_tarjeta{
-    max-width: 100%;
-    max-height: 40px;
-    background-color: var(--color-boton-oscuro);
-
-    
+    width: 100%;
+    height: 40px;   
 }
 
 .btn_tarjeta {
-    max-width: 100%;
-    max-height: 40px;
+    width: 100%;
+    height: 100%;
     background-color: var(--color-boton-oscuro);
     color: var(--color-texto-fondo-oscuro);
     text-decoration: none;
@@ -551,7 +554,6 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-
 }
 
 .bi-arrow-up-short {
@@ -559,6 +561,8 @@ header {
   display: inline-block;
   transform: rotate(45deg);
 }
+
+/*====== TARJETA HOVER BTN ========================================================================*/ 
 
 .btn_tarjeta:hover {
     background-color: var(--color-hover-boton-oscuro);
