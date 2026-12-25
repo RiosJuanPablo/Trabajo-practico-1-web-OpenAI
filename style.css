@@ -601,12 +601,45 @@ header {
 
 /*====== FOOTER ========================================================================*/ 
 
+footer {
+    width: 1440px;
+    padding: 0px 32px;
+
+}
+
 .seccion_footer {
-    max-width: 1440px;
+   
     display: flex;
     flex-direction: row;
-    flex: 1;
     justify-content: center;
     align-items: center;
-    gap: 30px;
+    gap: 25px;
+    
 }
+
+.seccion_logos_redes { 
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+
+.seccion_copyright {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.seccion_btn_español {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+}
+
