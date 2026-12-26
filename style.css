@@ -29,7 +29,7 @@
 
 body {
     margin: 0;
-    min-height: 200vh;
+    max-height: 100%;
     background-color: var(--color-fondo-claro);
     display: flex;
     flex-direction: column;
@@ -602,19 +602,23 @@ header {
 /*====== FOOTER ========================================================================*/ 
 
 footer {
-    width: 1440px;
-    padding: 0px 32px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
 }
 
 .seccion_footer {
-   
+    width: 100%;
+    max-width: 1440px;
+    padding: 0px 32px 20px 32px;     
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
     gap: 25px;
-    
 }
 
 .seccion_logos_redes { 
@@ -622,24 +626,74 @@ footer {
     display: flex;
     flex-direction: row;
     justify-content: flex-start;
-    align-items: center;
+    align-items: stretch;
+    gap: 10px;
+       
 }
 
+.seccion_logos_redes a {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.seccion_logos_redes i {
+    color: #000000;
+    font-size: 20px;
+
+}
 
 .seccion_copyright {
     flex: 1;
     display: flex;
     flex-direction: row;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
+    gap: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
 }
 
+.seccion_copyright a {
+    text-decoration-color: rgb(196, 196, 196);
+    text-decoration-thickness: 1.3px;
+    color: var(--color-texto-fondo-claro);
+    text-underline-offset: 2px;
+    
+}
 
 .seccion_btn_español {
+    height: 100%;
     flex: 1;
     display: flex;
     flex-direction: row;
     justify-content: flex-end;
-    align-items: center;
+    align-items: stretch;
 }
 
+.btn_español_latinoamerica {
+    height: 40px;
+    border-radius: 20px;
+    padding: 0px 20px 0px 18px;
+    background-color: var(--color-boton-claro);
+    border: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.español_latinoamerica {
+    display: flex;
+    gap: 10px;
+}
+
+.español_latinoamerica .latinoamerica {
+    color: var(--color-botones-nav-claros);
+}
