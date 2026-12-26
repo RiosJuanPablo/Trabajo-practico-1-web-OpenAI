@@ -38,7 +38,7 @@ body {
 
 
 
-/* ====== SECCION HEADER ======================================================================== */
+/* ====== SECCION HEADER ===========================================================================*/
 
 header {
    width: 100%;
@@ -211,7 +211,7 @@ header {
 
 }
 
-/* ====== ESTRUCTURA RESPONSIVE HEADER ====== */
+/* ====== RESPONSIVE HEADER =============================================================================*/
 
 @media screen and (max-width: 1250px) {
     .navegacion_isquierda {
@@ -236,24 +236,33 @@ header {
     .btn_hablar_con {
         display: none;
     }  
+
+    .contenedor-header {
+    padding: 0 20px;
+    gap: 16px;
+  }
+
  }
 
 
- /* ====== ESTRUCTURA CSS SECTION HERO ====== */
+ /* ====== SECTION HERO =============================================================================== */
 
  section  {
     width: 100%;
-    height: 100%;
+    max-width: 1440px;
     display: flex;
+    flex-direction: column;
     justify-content: center;
+    padding: 0px 32px;
+    gap: 10px;
 }
 
- .contenedor-hero {
+ .contenedor_hero {
     width: 100%;
     max-width: 1440px;
     min-height: 664px;
     height: auto;
-    padding: 0px 32px;
+  
     gap: 48px;
     background-color: var(--color-fondo-claro);
     display: flex;
@@ -261,16 +270,15 @@ header {
    
 }
 
-.contenedor-isquierdo-texto {
-   width: 50%;
+.texto_isquierdo_hero {
+   width: 100%;
    min-width: 0;
    display: flex;
    justify-content: end;
-   flex: 1 1 0
-
+   flex: 1
 }
 
- .hero-isquierdo-texto {
+ .texto_hero {
     max-width: 100%;
     height: auto;
     font-family: 'Inter', sans-serif;
@@ -283,33 +291,32 @@ header {
     
  }
 
- .hero-isquierdo-texto .p-openai  {
+ .texto_hero .p-openai  {
     font-size: 14px;
     font-weight: 500;
  }
 
- .hero-isquierdo-texto h1 {
+ .texto_hero h1 {
     font-size: 64px;
     font-weight: 500;
     line-height: 1;
     font-size: clamp(40px, 5vw, 64px);
  }
 
- .hero-isquierdo-texto .p-reune {
+ .texto_hero .p-reune {
     font-size: 15px;
     font-weight: 400;
     line-height: 1.5;
  }
 
-.btn-isquierda-hero {
+.btn_hero {
     display: flex;
     flex-direction: row;
     justify-content: start;
-   
     gap: 20px;
 }
 
-.btn-isquierda-hero .btn-probar {
+.btn_hero .btn-probar {
     background-color: var(--color-boton-oscuro);
     color: var(--color-texto-fondo-oscuro);
     text-decoration: none;
@@ -319,9 +326,12 @@ header {
     font-weight: 600;
     font-size: 13px;
     cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.btn-isquierda-hero .btn-comunicate {
+.btn_hero .btn-comunicate {
     background-color: var(--color-boton-claro);
     color: var(--color-texto-fondo-claro);
     text-decoration: none;
@@ -331,26 +341,40 @@ header {
     font-weight: 600;
     font-size: 13px;
     cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.hero-derecho-img {
-    width: 50%;
+.img_derecho_hero {
+    max-width: 100%;
+    height: auto;
     min-width: 0;
     display: flex;
     justify-content: center;
-    flex: 1 1 0;
+    flex: 1;
     
    
  }
 
- .hero-derecho-img img {
+ .img_derecho_hero img {
   display: block;
-  width: 100%;
+  max-width: 100%;
+  height: auto;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   height: auto;
-  border-radius: 10px;
-      
+  border-radius: 10px;   
+ }
+
+ .btn_hero.responsive {
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 3;
  }
 
  .btn-comunicate:hover {
@@ -362,11 +386,10 @@ header {
 .btn-probar:hover {
     background-color: var(--color-hover-boton-oscuro);
     transition: background-color 0.25s ease;
-
 }
 
  @media screen and (max-width: 1250px) {
-    .btn-isquierda-hero {
+    .btn_hero {
         width: 100%;
         display: flex;
         flex-direction: column;
@@ -377,43 +400,38 @@ header {
     }
 
     @media screen and (max-width: 768px) {
-  .contenedor-header {
-    padding: 0 20px;
-    gap: 16px;
-  }
-
-  .contenedor-hero {
+  .contenedor_hero {
     flex-direction: column;
     min-height: 0;
     padding: 40px 20px;
     gap: 32px;
   }
 
-  .contenedor-isquierdo-texto,
-  .hero-derecho-img {
-    width: 100%;
+  .texto_isquierdo_hero,
+  .img_derecho_hero {
+    max-width: 100%;
     flex: none;
   }
 
-  .hero-isquierdo-texto h1 {
+  .texto_hero h1 {
     font-size: clamp(36px, 10vw, 52px);
   }
 
 
-  .btn-isquierda-hero {
+  .btn_hero {
     display: flex;
     flex-direction: row;
 
   }
 
-  .hero-derecho-img img {
-    width: 100%;
+  .img_derecho_hero img {
+    max-width: 100%;
   }
 }
 
  @media screen and (max-width: 625px) {
   
-  .btn-isquierda-hero {
+  .btn_hero {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -569,14 +587,14 @@ header {
     transform: rotate(45deg);
 }
 
-/*====== TARJETA HOVER BTN ========================================================================*/ 
+/*====== TARJETA HOVER BTN ===========================================================================*/ 
 
 .btn_tarjeta:hover {
     background-color: var(--color-hover-boton-oscuro);
     transition: background-color 0.25s ease;
 }
 
-/*====== TARJETA RESPONSIVE ========================================================================*/ 
+/*====== TARJETA RESPONSIVE ==========================================================================*/ 
 
   @media screen and (max-width: 768px) {
 
@@ -591,13 +609,9 @@ header {
 }
 
 
+/*====================================================================================================*/
 
-
-
-
-
-
-/*====== FOOTER ========================================================================*/ 
+/*====== FOOTER ======================================================================================*/ 
 
 footer {
   width: 100%;
@@ -620,13 +634,13 @@ footer {
 }
 
 .seccion_logos_redes { 
+    min-width: 0;
     flex: 1;
     display: flex;
     flex-direction: row;
     justify-content: flex-start;
     align-items: center;
-    gap: 10px;
-       
+    gap: 10px;      
 }
 
 .seccion_logos_redes a {
@@ -685,6 +699,12 @@ footer {
     font-family: 'Inter', sans-serif;
     font-size: 13px;
     font-weight: 500;
+    cursor: pointer;
+}
+
+.btn_español_latinoamerica:hover {
+    background-color: var(--color-hover-boton-claro);
+    transition: background-color 0.25s ease;
 }
 
 .español_latinoamerica {
@@ -750,7 +770,7 @@ footer {
 
   .seccion_copyright_responsive {
     display: none;
-  }
+}
 
   .seccion_copyright {
    display: flex;
@@ -759,9 +779,25 @@ footer {
 }
 
 @media screen and (max-width: 350px) {
+  .seccion_logos_redes { 
+    justify-content: center;
+    gap: 5px;      
+}
 
-    .seccion_copyright {
-        flex-direction: column;
-    }
+   .seccion_logos_redes a {
+    width: 20px;
+    height: 20px;
+    justify-content: center;
+   
+}
+
+  .seccion_logos_redes i {
+    color: #000000;
+    font-size: 20px;
+
+}
+  .seccion_copyright {
+    flex-direction: column;
+}
 
 }
