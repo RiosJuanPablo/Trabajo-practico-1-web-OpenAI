@@ -603,17 +603,16 @@ header {
 
 footer {
   width: 100%;
-  height: 100%;
+  max-width: 1440px;
+  padding: 0px 32px 20px 32px;
   display: flex;
-  justify-content: center;
-  align-items: center;
-
+  flex-direction: column;
+  align-items: start;
+  gap: 25px;
 }
 
 .seccion_footer {
     width: 100%;
-    max-width: 1440px;
-    padding: 0px 32px 20px 32px;     
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -626,7 +625,7 @@ footer {
     display: flex;
     flex-direction: row;
     justify-content: flex-start;
-    align-items: stretch;
+    align-items: center;
     gap: 10px;
        
 }
@@ -696,4 +695,68 @@ footer {
 
 .español_latinoamerica .latinoamerica {
     color: var(--color-botones-nav-claros);
+}
+
+.seccion_copyright_responsive {
+    flex: 1;
+    display: none;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+}
+
+.seccion_copyright_responsive a {
+    text-decoration-color: rgb(196, 196, 196);
+    text-decoration-thickness: 1.3px;
+    color: var(--color-texto-fondo-claro);
+    text-underline-offset: 2px;   
+}
+
+@media screen and (max-width: 1215px) {
+
+   .seccion_copyright_responsive {
+    display: flex;
+  }
+
+  .seccion_copyright {
+   display: none;  
+}
+}
+
+
+@media screen and (max-width: 700px) {
+
+  .seccion_footer {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+  .seccion_logos_redes { 
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+       
+}
+
+  .seccion_logos_redes a {
+    justify-content: space-between;
+}
+
+  .seccion_logos_redes i {
+    font-size: 28px;
+}
+
+  .seccion_copyright_responsive {
+    display: none;
+  }
+
+  .seccion_copyright {
+   display: flex;
+   
+}
 }
