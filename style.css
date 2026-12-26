@@ -227,7 +227,7 @@ header {
     .btn_layout_nav_responsive {
      display: block; 
     }
- }
+}
  
  @media screen and (max-width: 768px) {
     .btn_prueba_openai {
@@ -242,12 +242,12 @@ header {
     gap: 16px;
   }
 
- }
+}
 
 
  /* ====== SECTION HERO =============================================================================== */
 
- section  {
+ .hero_section  {
     width: 100%;
     max-width: 1440px;
     display: flex;
@@ -260,9 +260,8 @@ header {
  .contenedor_hero {
     width: 100%;
     max-width: 1440px;
-    min-height: 664px;
+    min-height: 100%;
     height: auto;
-  
     gap: 48px;
     background-color: var(--color-fondo-claro);
     display: flex;
@@ -289,25 +288,25 @@ header {
     gap: 25px;
     
     
- }
+}
 
  .texto_hero .p-openai  {
     font-size: 14px;
     font-weight: 500;
- }
+}
 
  .texto_hero h1 {
     font-size: 64px;
     font-weight: 500;
     line-height: 1;
     font-size: clamp(40px, 5vw, 64px);
- }
+}
 
  .texto_hero .p-reune {
     font-size: 15px;
     font-weight: 400;
     line-height: 1.5;
- }
+}
 
 .btn_hero {
     display: flex;
@@ -347,35 +346,20 @@ header {
 }
 
 .img_derecho_hero {
-    max-width: 100%;
+    width: auto;
     height: auto;
     min-width: 0;
     display: flex;
     justify-content: center;
     flex: 1;
-    
-   
- }
+}
 
  .img_derecho_hero img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  height: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
   border-radius: 10px;   
- }
-
- .btn_hero.responsive {
-    
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    flex: 3;
- }
+}
 
  .btn-comunicate:hover {
     background-color: var(--color-hover-boton-claro);
@@ -383,10 +367,13 @@ header {
 
 }
 
-.btn-probar:hover {
+  .btn-probar:hover {
     background-color: var(--color-hover-boton-oscuro);
     transition: background-color 0.25s ease;
 }
+
+
+/* ====== RESPONSIVE HERO =============================================================================*/
 
  @media screen and (max-width: 1250px) {
     .btn_hero {
@@ -394,62 +381,56 @@ header {
         display: flex;
         flex-direction: column;
         align-items: center;
-       
+    }
+    .contenedor_hero {
+        align-items: start;
+    } 
+}
+
+ @media screen and (max-width: 810px) {
+    .contenedor_hero {
+        flex-direction: column;
+        min-height: 0;
+        padding: 40px 20px;
+        gap: 32px;
     }
 
+    .texto_isquierdo_hero,
+    .img_derecho_hero {
+        max-width: 100%;
+        flex: none;
     }
 
-    @media screen and (max-width: 768px) {
-  .contenedor_hero {
-    flex-direction: column;
-    min-height: 0;
-    padding: 40px 20px;
-    gap: 32px;
-  }
-
-  .texto_isquierdo_hero,
-  .img_derecho_hero {
-    max-width: 100%;
-    flex: none;
-  }
-
-  .texto_hero h1 {
-    font-size: clamp(36px, 10vw, 52px);
-  }
+    .texto_hero h1 {
+       font-size: clamp(36px, 10vw, 52px);
+    }
 
 
-  .btn_hero {
-    display: flex;
-    flex-direction: row;
+    .btn_hero {
+        display: flex;
+        flex-direction: row;
+    }
 
-  }
-
-  .img_derecho_hero img {
-    max-width: 100%;
-  }
+    .img_derecho_hero img {
+        max-width: 100%;
+    }
 }
 
  @media screen and (max-width: 625px) {
   
-  .btn_hero {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    
-  }
+    .btn_hero {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
  }
-
-
-
-
-
-
 
  /*===== SECTION TARJETAS =====================================================================*/
 
  .contenedor-section-tarjetas {
+    width: 100%;
     max-width: 1440px;      
-    padding: 50px 32px;
+    padding: 0px 32px;
     display: flex;
     flex-direction: column;
     align-items: center;
