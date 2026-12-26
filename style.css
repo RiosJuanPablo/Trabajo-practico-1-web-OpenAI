@@ -649,7 +649,7 @@ footer {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    align-items: stretch;
+    align-items: center;
     gap: 8px;
     font-family: 'Inter', sans-serif;
     font-size: 14px;
@@ -715,6 +715,9 @@ footer {
     text-underline-offset: 2px;   
 }
 
+
+/*====== FOOTER RESPONSIVE ========================================================================*/ 
+
 @media screen and (max-width: 1215px) {
 
    .seccion_copyright_responsive {
@@ -737,14 +740,9 @@ footer {
 }
 
   .seccion_logos_redes { 
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-       
-}
-
-  .seccion_logos_redes a {
+    width: 100%;
     justify-content: space-between;
+         
 }
 
   .seccion_logos_redes i {
@@ -759,4 +757,12 @@ footer {
    display: flex;
    
 }
+}
+
+@media screen and (max-width: 350px) {
+
+    .seccion_copyright {
+        flex-direction: column;
+    }
+
 }
