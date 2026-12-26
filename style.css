@@ -21,7 +21,7 @@
         --color-hover-boton-oscuro: #303030;
     }
 
-    
+
 
 * {
     padding: 0;
@@ -43,22 +43,22 @@ body {
 /* ====== SECCION HEADER ===========================================================================*/
 
 header {
-   width: 100%;
-   max-width: 1440px;
-   min-width: 0;
-   position: sticky;
-   top: 0;
-   z-index: 1000;
+    width: 100%;
+    max-width: 1440px;
+    min-width: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .contenedor_header {
-   background-color: var(--color-fondo-claro);
-   display: flex;
-   flex-direction: row;
-   justify-content: center;
-   align-items: center;  
-   gap: 41px;
-   padding: 16px 32px;
+    background-color: var(--color-fondo-claro);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;  
+    gap: 41px;
+    padding: 16px 32px;
 }
 
 .contenedor_logo {
@@ -265,11 +265,11 @@ header {
 }
 
 .texto_isquierdo_hero {
-   width: 100%;
-   min-width: 0;
-   display: flex;
-   justify-content: end;
-   flex: 1
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    justify-content: end;
+    flex: 1
 }
 
 .texto_hero {
