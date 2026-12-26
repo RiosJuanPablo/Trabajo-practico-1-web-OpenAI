@@ -16,7 +16,7 @@
         --color-boton-claro: #f0f0f0;
         --color-boton-oscuro: #000000;
          /* COLOR HOVER */
-        --color-hover-texto-nav-isquierdo: #080808;
+        --color-hover-texto-nav-isquierdo: #767676;
         --color-hover-boton-claro: #d8d8d8;
         --color-hover-boton-oscuro: #303030;
     }
@@ -28,73 +28,65 @@
   }
 
 body {
-    margin: 0;
     max-height: 100%;
     background-color: var(--color-fondo-claro);
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
     align-items: center;
     gap: 25px;
 }
 
 
 
-/* ====== ESTRUCTURA CSS HEADER ====== */
+/* ====== SECCION HEADER ======================================================================== */
 
 header {
-    width: 100%;
-    max-width: 1440px;
-    min-width: 0;
-    background-color: red;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-   
-    }
+   width: 100%;
+   max-width: 1440px;
+   min-width: 0;
+   position: sticky;
+   top: 0;
+   z-index: 1000;
+}
 
-.contenedor-header {
-    width: 1440px;      
-    height: 64px;   
-    background-color: var(--color-fondo-claro);
-    display: flex;
-    flex-direction: row;
-   
-    align-items: center;  
-    gap: 41px;
-    padding: 0px 32px;
-   
-  
-    }
+.contenedor_header {
+   background-color: var(--color-fondo-claro);
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;  
+   gap: 41px;
+   padding: 16px 32px;
+}
 
-.contenedor-logo {
+.contenedor_logo {
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    gap: 14px;
- 
+    gap: 11px; 
 }    
-    
 
-.contenedor-logo span {
+.contenedor_logo i {
+    font-size: 24px;
+}    
+
+.contenedor_logo span {
     font-family: 'Inter', sans-serif;
     font-weight: 700;
-    font-size: 17px;
+    font-size: 18px;
 }
 
     
-.contenedor-navegacion {
+.contenedor_navegacion {
     width: 100%;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    
 }
     
-.navegacion-isquierda {
+.navegacion_isquierda {
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -104,17 +96,17 @@ header {
 
 
     
-.navegacion-isquierda a {
+.navegacion_isquierda a {
     text-decoration: none;
-    color: var(--color-botones-nav-claros);
+    color: var(--color-texto-fondo-claro);
     font-family: 'Inter', sans-serif;
     font-weight: 500;
     font-size: 13px;
 
 }
 
-.navegacion-derecha {
-   display: flex;
+.navegacion_derecha {
+    display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
@@ -122,20 +114,20 @@ header {
 }
 
 
-/* ====== BOTONES HEADER ====== */
+/* ====== BOTONES HEADER ========================================================================= */
 
-.btn-lupa {
+.btn_lupa {
     padding: 0 16px;
     border: none;
     background-color: var(--color-fondo-claro);
-    color: var(--color-botones-nav-claros);
+    color: var(--color-texto-fondo-claro);
     -webkit-text-stroke: 0.3px currentColor;
     cursor: pointer;
 
 }
 
 
-.btn-prueba-openai {
+.btn_prueba_openai {
     background-color: var(--color-boton-claro);
     color: var(--color-texto-fondo-claro);
     border: none;
@@ -147,11 +139,11 @@ header {
     cursor: pointer;
 }
 
-.btn-prueba-openai i {
+.btn_prueba_openai i {
     -webkit-text-stroke: 0.3px currentColor;
 }
 
-.btn-hablar-con {
+.btn_hablar_con {
     background-color: var(--color-boton-oscuro);
     color: var(--color-texto-fondo-oscuro);
     border: none;
@@ -163,7 +155,7 @@ header {
     cursor: pointer;
 }
 
-.btn-lupa-responsive {
+.btn_lupa_responsive {
     display: none; 
     background-color: var(--color-fondo-claro);
     color: var(--color-botones-nav-claros);
@@ -173,7 +165,7 @@ header {
     -webkit-text-stroke: 0.3px currentColor;
 }
 
-.btn-layout-nav-responsive {
+.btn_layout_nav_responsive {
     display: none; 
     background-color: var(--color-fondo-claro);
     color: var(--color-botones-nav-claros);
@@ -184,30 +176,36 @@ header {
     
 }
 
-/* ====== ESTRUCTURA HOVER ====== */
+/* ====== HOVER BOTONES HEADER =========================================================================== */
 
-.navegacion-isquierda:hover {
+.navegacion_isquierda a:hover {
     color: var(--color-hover-texto-nav-isquierdo);
-    transition: color 0.2s ease;
+    transition: color 0.52s ease;
 }
 
-.btn-lupa-responsive:hover {
+.btn_lupa i:hover {
     color: var(--color-hover-texto-nav-isquierdo);
-    transition: color 0.2s ease;
+    transition: color 0.25s ease;
 }
 
-.btn-layout-nav-responsive:hover {
+
+.btn_lupa_responsive i:hover {
     color: var(--color-hover-texto-nav-isquierdo);
-    transition: color 0.2s ease;
+    transition: color 0.25s ease;
 }
 
-.btn-prueba-openai:hover {
+.btn_layout_nav_responsive:hover {
+    color: var(--color-hover-texto-nav-isquierdo);
+    transition: color 0.25s ease;
+}
+
+.btn_prueba_openai:hover {
     background-color: var(--color-hover-boton-claro);
     transition: background-color 0.25s ease;
 
 }
 
-.btn-hablar-con:hover {
+.btn_hablar_con:hover {
     background-color: var(--color-hover-boton-oscuro);
     transition: background-color 0.25s ease;
 
@@ -216,26 +214,26 @@ header {
 /* ====== ESTRUCTURA RESPONSIVE HEADER ====== */
 
 @media screen and (max-width: 1250px) {
-    .navegacion-isquierda {
+    .navegacion_isquierda {
         display: none;
     }
-    .contenedor-navegacion {
+    .contenedor_navegacion {
         display: flex;
         justify-content: flex-end;
     }
-    .btn-lupa-responsive {
+    .btn_lupa_responsive {
         display: block;
     }
-    .btn-layout-nav-responsive {
+    .btn_layout_nav_responsive {
      display: block; 
     }
  }
  
  @media screen and (max-width: 768px) {
-    .btn-prueba-openai {
+    .btn_prueba_openai {
         display: none;
     }
-    .btn-hablar-con {
+    .btn_hablar_con {
         display: none;
     }  
  }
@@ -604,6 +602,7 @@ header {
 footer {
   width: 100%;
   max-width: 1440px;
+  min-width: 0;
   padding: 0px 32px 20px 32px;
   display: flex;
   flex-direction: column;
